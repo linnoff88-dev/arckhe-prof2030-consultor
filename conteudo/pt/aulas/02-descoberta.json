@@ -334,7 +334,7 @@
           "pronto": "a tabela tem uma linha por ferramenta encontrada, com o dado que entra e um risco marcado."
         }
       ],
-      "fonte": "Empresa-laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-lab</a>. O gabarito fica numa página separada, com aviso."
+      "fonte": "Empresa-laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-prof2030-lab</a>. O gabarito fica numa página separada, com aviso."
     },
     {
       "tipo": "quiz",
@@ -416,17 +416,17 @@
       "links": [
         {
           "t": "Empresa-laboratório: Horizonte Distribuidora",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/",
           "icone": "pasta"
         },
         {
           "t": "Base comum: dados, LGPD e escolha de fornecedor",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/",
           "icone": "cadeado"
         },
         {
           "t": "Laboratório Horizonte: Inventário e IA na sombra (F12)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/inventario.html",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/inventario.html",
           "icone": "lupa"
         }
       ]

@@ -1,20 +1,9 @@
-﻿# prof2030-consultor
+[![arckhe-prof2030-consultor — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prof2030-consultor/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# prof2030-consultor
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha no ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/337-profissional-2030-consultor-de-ia-diagnostico-piloto-e-medicao-de-valor-8-aulas/)
-- [Guia: como aprender inteligência artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prof2030-consultor/cursos/337-profissional-2030-consultor-de-ia-diagnostico-piloto-e-medicao-de-valor-8-aulas/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-prof2030-consultor/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-prof2030-consultor/cursos/)

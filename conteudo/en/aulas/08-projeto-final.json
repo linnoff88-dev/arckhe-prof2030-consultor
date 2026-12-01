@@ -137,7 +137,7 @@
           "pronto": "the sum is 70 or more and no criterion has a zero. Then check it against the lab answer key."
         }
       ],
-      "fonte": "Lab and answer key: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-lab</a> (the answer key is on a separate page, with a spoiler warning)."
+      "fonte": "Lab and answer key: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-prof2030-lab</a> (the answer key is on a separate page, with a spoiler warning)."
     },
     {
       "tipo": "quiz",
@@ -241,17 +241,17 @@
       "links": [
         {
           "t": "Lab company and answer key",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/",
           "icone": "pasta"
         },
         {
           "t": "AI auditor: the risk screening that complements the diagnosis",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/",
           "icone": "escudo"
         },
         {
           "t": "Professional 2030: ARCKHÉ certification (details coming soon)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/",
           "icone": "camadas"
         },
         {
@@ -291,12 +291,12 @@
         },
         {
           "t": "Horizonte Lab: Metrics dashboard (F11)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/painel/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/pecas/painel/",
           "icone": "lupa"
         },
         {
           "t": "Horizonte Lab: Inventory and shadow AI (F12)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/inventario.html",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-consultor/arckhe-/inventario.html",
           "icone": "lupa"
         }
       ]
