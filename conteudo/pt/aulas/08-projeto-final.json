@@ -137,7 +137,7 @@
           "pronto": "a soma é 70 ou mais e nenhum critério tem zero. Depois, confira com o gabarito do laboratório."
         }
       ],
-      "fonte": "Laboratório e gabarito: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">linnoff88-dev.github.io/arckhe-prof2030-lab</a> (o gabarito fica numa página separada, com aviso de spoiler)."
+      "fonte": "Laboratório e gabarito: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-lab</a> (o gabarito fica numa página separada, com aviso de spoiler)."
     },
     {
       "tipo": "quiz",

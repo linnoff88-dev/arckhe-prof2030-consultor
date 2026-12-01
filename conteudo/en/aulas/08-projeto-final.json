@@ -137,7 +137,7 @@
           "pronto": "the sum is 70 or more and no criterion has a zero. Then check it against the lab answer key."
         }
       ],
-      "fonte": "Lab and answer key: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">linnoff88-dev.github.io/arckhe-prof2030-lab</a> (the answer key is on a separate page, with a spoiler warning)."
+      "fonte": "Lab and answer key: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-lab</a> (the answer key is on a separate page, with a spoiler warning)."
     },
     {
       "tipo": "quiz",

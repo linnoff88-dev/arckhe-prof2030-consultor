@@ -334,7 +334,7 @@
           "pronto": "la tabla tiene una fila por cada herramienta encontrada, con el dato que entra y un riesgo marcado."
         }
       ],
-      "fonte": "Empresa-laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">linnoff88-dev.github.io/arckhe-prof2030-lab</a>. La respuesta modelo está en una página aparte, con aviso."
+      "fonte": "Empresa-laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-/\" target=\"_blank\" rel=\"noopener\">https://linnoff88-dev.github.io/arckhe-prof2030-lab</a>. La respuesta modelo está en una página aparte, con aviso."
     },
     {
       "tipo": "quiz",
